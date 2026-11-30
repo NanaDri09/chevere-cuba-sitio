@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Chévere Cuba: cooperativa de guías cubanos. Tours a pie por La Habana, excursiones a Viñales, Trinidad y circuitos por toda la isla.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Chévere Cuba · Caminos con alma">
+    <meta property="og:description" content="Chévere Cuba: cooperativa de guías cubanos. Tours a pie por La Habana, excursiones a Viñales, Trinidad y circuitos por toda la isla.">
+    <link rel="icon" href="imagenes/logo.jpg">
+    <title>Chévere Cuba · Caminos con alma</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body data-page="index">
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="navbar-logo">
+            <img src="imagenes/logo.jpg" alt="Chevere Cuba Logo">
+        </div>
+        <ul class="navbar-links" id="menu-principal">
+            <li><a data-i18n="nav_inicio" href="#inicio">Inicio</a></li>
+            <li><a data-i18n="nav_descubre" href="#descubre">Descubre Cuba</a></li>
+            <li><a data-i18n="nav_nosotros" href="#nosotros">Nosotros</a></li>
+            <li><a data-i18n="nav_galeria" href="#galeria">Galería</a></li>
+            <li><a data-i18n="nav_paquetes" href="#paquetes" class="btn-nav">Ver Rutas</a></li>
+        </ul>
+        <div class="nav-actions">
+            <div class="lang-switch" role="group" aria-label="Idioma / Language / Langue">
+                <button type="button" data-lang="es" lang="es" aria-label="Español">ES</button>
+                <button type="button" data-lang="en" lang="en" aria-label="English">EN</button>
+                <button type="button" data-lang="fr" lang="fr" aria-label="Français">FR</button>
+            </div>
+            <button type="button" class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+        <div class="hero-slides">
+            <div class="hero-slide slide-1 active"></div>
+            <div class="hero-slide slide-2"></div>
+            <div class="hero-slide slide-3"></div>
+            <div class="hero-slide slide-4"></div>
+            <div class="hero-slide slide-5"></div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p data-i18n="hero_subtitle" class="hero-subtitle">Chévere Cuba</p>
+            <h1 data-i18n="hero_title" class="hero-title">Caminos con alma</h1>
+            <p data-i18n="hero_desc" class="hero-desc">Somos guías cubanos. Te mostramos Cuba por dentro: sus calles, su gente, sus historias.</p>
+            <a data-i18n="hero_btn" href="#descubre" class="btn-hero">Descubre la isla</a>
+        </div>
+        <div class="hero-dots">
+            <button type="button" class="dot active" aria-label="Ir a la imagen 1"></button>
+            <button type="button" class="dot" aria-label="Ir a la imagen 2"></button>
+            <button type="button" class="dot" aria-label="Ir a la imagen 3"></button>
+            <button type="button" class="dot" aria-label="Ir a la imagen 4"></button>
+            <button type="button" class="dot" aria-label="Ir a la imagen 5"></button>
+        </div>
+        <div class="hero-scroll-indicator">
+            <a href="#descubre"><span></span></a>
+        </div>
+    </section>
+
+    <!-- DESCUBRE CUBA -->
+    <section id="descubre" class="descubre">
+        <div class="descubre-text">
+            <span data-i18n="descubre_etiqueta" class="seccion-etiqueta">Guías locales de confianza</span>
+            <h2 data-i18n="descubre_h2">Cuba por dentro,<br>con quien la vive</h2>
+            <p data-i18n="descubre_p1">
+                Somos una cooperativa de cinco guías cubanos. Detrás de cada ruta hay horas de preparación
+                y mucho cariño por lo que contamos. Caminamos contigo, te explicamos las historias
+                y te recomendamos lo que solo conoce quien vive aquí.
+            </p>
+            <p data-i18n="descubre_p2">
+                Desde las calles empedradas de <strong>La Habana Vieja</strong> hasta los valles de tabaco de
+                <strong data-i18n="g3_title">Viñales</strong>, desde la arquitectura colonial de <strong data-i18n="g2_title">Trinidad</strong> hasta
+                las plazas de <strong>Camagüey</strong>, cada rincón de la isla guarda
+                una historia que merece ser contada en persona.
+            </p>
+            <p data-i18n="descubre_p3">
+                No somos una agencia convencional. Somos cubanos que conocen su tierra
+                y quieren compartirla tal como es: auténtica, viva y llena de alma.
+            </p>
+        </div>
+        <div class="descubre-imagen">
+            <img loading="lazy" decoding="async" src="imagenes/collage-cuba.jpg" alt="Collage de Cuba">
+            <div class="descubre-badge">
+                <span class="badge-numero">7</span>
+                <span data-i18n="descubre_badge" class="badge-texto">destinos<br>disponibles</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- HIGHLIGHTS -->
+    <section class="highlights">
+        <div class="highlight-card">
+            <div class="highlight-icon">🚶</div>
+            <h3 data-i18n="hl1_h3">Tours a pie</h3>
+            <p data-i18n="hl1_p">Recorremos La Habana contigo: plazas, calles empedradas e historias que no están en las guías.</p>
+        </div>
+        <div class="highlight-card">
+            <div class="highlight-icon">🗺️</div>
+            <h3 data-i18n="hl2_h3">Excursiones por Cuba</h3>
+            <p data-i18n="hl2_p">Viñales, Trinidad, Cienfuegos, Camagüey y más. Un día o varios, a tu ritmo.</p>
+        </div>
+        <div class="highlight-card">
+            <div class="highlight-icon">👥</div>
+            <h3 data-i18n="hl3_h3">Grupo o privado</h3>
+            <p data-i18n="hl3_p">Elige grupo pequeño para ahorrar o privado para ir a tu medida. Ambas opciones disponibles.</p>
+        </div>
+        <div class="highlight-card">
+            <div class="highlight-icon">💬</div>
+            <h3 data-i18n="hl4_h3">Reserva por WhatsApp</h3>
+            <p data-i18n="hl4_p">Rápido, humano y sin complicaciones.</p>
+        </div>
+    </section>
+
+    <!-- QUIÉNES SOMOS -->
+    <section id="nosotros" class="nosotros">
+        <div class="nosotros-imagen">
+            <img loading="lazy" decoding="async" src="imagenes/logo.jpg" alt="Equipo Chevere Cuba">
+            <div class="nosotros-badge">
+                <span class="badge-numero">5★</span>
+                <span data-i18n="nosotros_badge" class="badge-texto">servicio<br>garantizado</span>
+            </div>
+        </div>
+        <div class="nosotros-text">
+            <span data-i18n="nosotros_etiqueta" class="seccion-etiqueta">Quiénes somos</span>
+            <h2 data-i18n="nosotros_h2">Cinco guías,<br>una misma idea</h2>
+            <p data-i18n="nosotros_p1">
+                Somos una cooperativa de cinco guías cubanos. Nuestra idea es simple:
+                que conozcas Cuba por dentro. No el Cuba de los folletos,
+                sino el de las calles, los patios, la música que sale de las ventanas
+                y las historias que solo cuenta quien vive aquí.
+            </p>
+            <p data-i18n="nosotros_p2">
+                Caminamos contigo, te explicamos las historias y te recomendamos
+                lo que solo conoce quien vive aquí. Cada ruta está preparada con cuidado
+                y la ajustamos a lo que tú quieres ver.
+            </p>
+            <div class="nosotros-stats">
+                <div class="stat">
+                    <span class="stat-numero">5</span>
+                    <span data-i18n="stat1_label" class="stat-label">Guías cubanos</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-numero">7</span>
+                    <span data-i18n="stat2_label" class="stat-label">Destinos en Cuba</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-numero">+15</span>
+                    <span data-i18n="stat3_label" class="stat-label">Rutas disponibles</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERÍA -->
+    <section id="galeria" class="galeria">
+        <div class="galeria-header">
+            <span data-i18n="galeria_etiqueta" class="seccion-etiqueta">Galería</span>
+            <h2 data-i18n="galeria_h2">Cuba en imágenes</h2>
+        </div>
+        <div class="galeria-grid">
+            <div class="galeria-item grande">
+                <img loading="lazy" decoding="async" src="imagenes/playa-varadero.jpg" alt="Playa de Varadero">
+                <div class="galeria-overlay"><span data-i18n="g1_title">Varadero</span><p data-i18n="g1_desc">Las aguas más transparentes del Caribe. Más de 20 km de arena blanca en la costa norte de Cuba.</p></div>
+            </div>
+            <div class="galeria-item">
+                <img loading="lazy" decoding="async" src="imagenes/trinidad-cuba.jpg" alt="Trinidad Cuba">
+                <div class="galeria-overlay"><span>Trinidad</span><p data-i18n="g2_desc">Ciudad colonial del siglo XVIII declarada Patrimonio de la Humanidad. Sus calles empedradas cuentan 500 años de historia.</p></div>
+            </div>
+            <div class="galeria-item">
+                <img loading="lazy" decoding="async" src="imagenes/vinales.jpg" alt="Viñales">
+                <div class="galeria-overlay"><span>Viñales</span><p data-i18n="g3_desc">Valle de mogotes y vegas de tabaco. Paisaje Cultural de la Humanidad y corazón del mejor tabaco del mundo.</p></div>
+            </div>
+            <div class="galeria-item">
+                <img loading="lazy" decoding="async" src="imagenes/capitolio.jpg" alt="Capitolio de La Habana">
+                <div class="galeria-overlay"><span data-i18n="g4_title">La Habana</span><p data-i18n="g4_desc">El Capitolio Nacional, símbolo de la arquitectura neoclásica cubana. Construido en 1929, hoy sede de la Academia de Ciencias.</p></div>
+            </div>
+            <div class="galeria-item">
+                <img loading="lazy" decoding="async" src="imagenes/baile.jpg" alt="Baile cubano">
+                <div class="galeria-overlay"><span data-i18n="g5_title">Baile</span><p data-i18n="g5_desc">La rumba, el son y la salsa no se aprenden: se sienten. En Cuba la música y el baile son parte de la vida cotidiana.</p></div>
+            </div>
+            <div class="galeria-item">
+                <img loading="lazy" decoding="async" src="imagenes/santiago-de-cuba.jpg" alt="Santiago de Cuba">
+                <div class="galeria-overlay"><span data-i18n="g6_title">Santiago de Cuba</span><p data-i18n="g6_desc">Cuna del son cubano y de la Revolución. La ciudad más caribeña de la isla, con una energía única.</p></div>
+            </div>
+            <div class="galeria-item">
+                <img loading="lazy" decoding="async" src="imagenes/mural-prehistoria-vinales.jpg" alt="Mural de la Prehistoria">
+                <div class="galeria-overlay"><span data-i18n="g7_title">Mural Prehistoria</span><p data-i18n="g7_desc">Obra de Leovigildo González. 120 metros de pintura rupestre contemporánea sobre la roca viva de un mogote.</p></div>
+            </div>
+            <div class="galeria-item">
+                <img loading="lazy" decoding="async" src="imagenes/capitolio2.jpg" alt="Capitolio">
+                <div class="galeria-overlay"><span data-i18n="g8_title">El Capitolio</span><p data-i18n="g8_desc">De noche, La Habana Vieja se transforma. La luz dorada sobre la piedra colonial es uno de los espectáculos más bellos de la isla.</p></div>
+            </div>
+            <div class="galeria-item">
+                <img loading="lazy" decoding="async" src="imagenes/trinidad.jpg" alt="Trinidad">
+                <div class="galeria-overlay"><span data-i18n="g9_title">Trinidad Colonial</span><p data-i18n="g9_desc">Balcones de hierro forjado, patios con buganvillas y trova en vivo. Un museo que todavía respira.</p></div>
+            </div>
+            <div class="galeria-item">
+                <img loading="lazy" decoding="async" src="imagenes/comida-cubana.jpg" alt="Comida Cubana">
+                <div class="galeria-overlay"><span data-i18n="g10_title">Gastronomía</span><p data-i18n="g10_desc">Ropa vieja, tostones, moros y cristianos. Raíces africanas, españolas y caribeñas en cada plato.</p></div>
+            </div>
+            <div class="galeria-item">
+                <img loading="lazy" decoding="async" src="imagenes/tabaco.jpg" alt="Tabaco Cubano">
+                <div class="galeria-overlay"><span data-i18n="g11_title">Tabaco</span><p data-i18n="g11_desc">Las vegas vueltabajeras producen el tabaco más fino del mundo. El arte del torcedor, de generación en generación.</p></div>
+            </div>
+            <div class="galeria-item">
+                <img loading="lazy" decoding="async" src="imagenes/ron.jpg" alt="Ron Cubano">
+                <div class="galeria-overlay"><span data-i18n="g12_title">Ron Cubano</span><p data-i18n="g12_desc">Desde el Havana Club hasta los rones artesanales de las casas particulares. Cada sorbo tiene historia.</p></div>
+            </div>
+            <div class="galeria-item">
+                <img loading="lazy" decoding="async" src="imagenes/catamaran.jpg" alt="Catamarán">
+                <div class="galeria-overlay"><span data-i18n="g13_title">Cayos</span><p data-i18n="g13_desc">Los cayos que rodean Cuba: aguas turquesas, arrecifes de coral y una calma que solo existe lejos de la orilla.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA - PASE A PARTE 2 -->
+    <section id="paquetes" class="cta">
+        <div class="cta-content">
+            <span data-i18n="cta_etiqueta" class="seccion-etiqueta claro">¿Listo para caminar con nosotros?</span>
+            <h2 data-i18n="cta_h2">Elige tu ruta por Cuba</h2>
+            <p data-i18n="cta_p">Tours en La Habana, excursiones de un día y circuitos de varios días. Grupo o privado, a tu medida.</p>
+            <a data-i18n="cta_btn" href="paquetes.html" class="btn-cta">Ver todas las rutas →</a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-logo">
+            <img loading="lazy" decoding="async" src="imagenes/logo.jpg" alt="Chevere Cuba">
+        </div>
+        <p data-i18n="footer_copy">© 2026 Chévere Cuba · Caminos con alma. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="translations.js"></script>
+    <script src="i18n.js"></script>
+    <script src="common.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
