@@ -60,8 +60,28 @@
 ===================== */
 .filtros-section {
     background: var(--crema);
-    padding: 36px 80px;
+    padding: 80px 80px 36px;
     border-bottom: 1px solid #e8e8e8;
+}
+
+.filtros-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.filtros-header h2 {
+    font-family: var(--fuente-titulo);
+    font-size: clamp(2rem, 3.5vw, 2.8rem);
+    color: var(--azul);
+    margin-top: 10px;
+    margin-bottom: 12px;
+}
+
+.filtros-header p {
+    font-size: 1.05rem;
+    color: #666;
+    max-width: 600px;
+    margin: 0 auto;
 }
 
 .filtros {
@@ -583,7 +603,7 @@
     }
 
     .filtros-section {
-        padding: 28px 40px;
+        padding: 60px 40px 28px;
     }
 }
 
@@ -614,7 +634,7 @@
     }
 
     .filtros-section {
-        padding: 24px;
+        padding: 48px 24px 24px;
     }
 }
 
