@@ -76,27 +76,7 @@ El sitio soporta **español, inglés y francés**. El selector está en el navba
 
 ---
 
-## Rutas disponibles
-
-| Categoría    | Ruta                            | Precio desde |
-|--------------|---------------------------------|--------------|
-| La Habana    | Habana Vieja a pie              | 22 €         |
-| La Habana    | La Habana de punta a punta      | 45 €         |
-| La Habana    | Arte y barrio                   | 32 €         |
-| La Habana    | Habana sabrosa                  | 32 €         |
-| Excursión    | Valle de Viñales                | 60 €         |
-| Excursión    | Trinidad colonial               | 38 €         |
-| Excursión    | Cienfuegos, la perla del sur    | 38 €         |
-| Circuito     | Circuito Occidente (2 días)     | 85 € / día   |
-| Circuito     | Circuito Centro (4-5 días)      | 85 € / día   |
-| Circuito     | La gran ruta (7+ días)          | 85 € / día   |
-
-Precios en euros por persona. Grupo pequeño o privado de 2 personas.
-
----
-
-## Contacto del negocio
-
+## Contacto del negoci
 | Canal     | Dato                          |
 |-----------|-------------------------------|
 | WhatsApp  | +53 5136 5016                 |
